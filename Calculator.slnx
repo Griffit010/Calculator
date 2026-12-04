@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Calculator/Calculator.vcxproj" Id="3b6e2c41-7d5a-4f0e-9c1a-5e8d2f7a6b90" />
+</Solution>
